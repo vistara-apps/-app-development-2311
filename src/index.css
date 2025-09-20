@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+@layer components {
+  .heading-1 {
+    @apply text-3xl font-semibold;
+  }
+  
+  .body-base {
+    @apply text-base leading-7;
+  }
+  
+  .body-large {
+    @apply text-lg leading-8;
+  }
+  
+  .display {
+    @apply text-5xl font-bold;
+  }
+}
